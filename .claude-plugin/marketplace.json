@@ -1,0 +1,33 @@
+{
+  "name": "charlesgreen-skills",
+  "owner": {
+    "name": "Charles Green",
+    "email": "hello@charles.green"
+  },
+  "metadata": {
+    "description": "Personal Agent Skills by Charles Green — Japanese language learning, translation, and B2B persona building.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "japanese-skills",
+      "description": "Japanese language skills: a JLPT N2-focused teacher and a Japanese <> English translator/interpreter.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/japanese-teacher",
+        "./skills/japanese-translator"
+      ]
+    },
+    {
+      "name": "growth-skills",
+      "description": "Go-to-market skills: a Charles Green persona builder for B2B buyer profiles, and a marketing copy auditor that scores landing pages against eight conversion best practices.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/persona-builder",
+        "./skills/marketing-copy-auditor"
+      ]
+    }
+  ]
+}
